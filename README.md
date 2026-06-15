@@ -83,13 +83,13 @@ Edita `data/contacts.csv`:
 
 ```csv
 phone,name
-3113248642,Juan Pérez
+3113242354,Juan Pérez
 3001234567,María García
 ```
 
 **Formato del teléfono:**
 - Colombia: `3XXXXXXXXX` (10 dígitos, sin +57)
-- El sistema agrega `57` automáticamente → `573113248642@c.us`
+- El sistema agrega `57` automáticamente → `573113276483@c.us`
 - Sin espacios, guiones ni paréntesis
 
 ### 5. Preparar el mensaje
@@ -126,9 +126,9 @@ La sesión queda guardada en `sessions/`. La próxima vez no pedirá QR (salvo q
 [19:15:17] WhatsApp sincronizado. Listo para enviar.
 [19:15:17] 3 contactos cargados desde CSV
 [19:15:17] Iniciando envío masivo a 3 contactos...
-[19:15:17] 📤 Enviando 1/3 → 573113248642@c.us
-[19:15:22] ✅ Enviado 1/3 - 573113248642@c.us (ack=1, id=true_573...)
-[19:15:22]    Destino confirmado por WhatsApp: 573113248642@c.us
+[19:15:17] 📤 Enviando 1/3 → 57xxxxxxxxx@c.us
+[19:15:22] ✅ Enviado 1/3 - 57xxxxxxxxx@c.us (ack=1, id=true_573...)
+[19:15:22]    Destino confirmado por WhatsApp: 57xxxxxxxxx@c.us
 [19:15:34] Esperando 12.4s antes del siguiente envío...
 ...
 [19:16:10] ────────── RESUMEN ──────────
